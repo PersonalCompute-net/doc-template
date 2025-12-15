@@ -1,0 +1,7 @@
+---
+include-in-header:
+  - 'header.tex'
+include-before-body: 
+  - 'front-matter.tex'
+resource-path:
+  - '.'
